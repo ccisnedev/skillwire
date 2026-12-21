@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.3.0
+
+Bumped to `modular_cli_sdk` ^0.11.0. The constraint `^0.8.1` admitted only
+0.8.x, so a CLI on a newer SDK could not mount the `skill` module at all.
+
+- No source change was needed: the five routes analyze clean and every test
+  passes against 0.11.0.
+- What a consumer sees comes from the SDK, not from this package: root
+  `--help` prints the catalog and root `--version` answers as `version`
+  (0.9.0), an optional help epilog (0.10.0), and a one-line hint instead of
+  the whole catalog on errors (0.11.0).
+- Minor rather than patch because a CLI still on `modular_cli_sdk` 0.8.x
+  cannot resolve this release.
+
+No route, validation message or exit code changed.
+
 ## 0.2.1
 
 Bumped to `cli_router` ^0.2.1 and `modular_cli_sdk` ^0.8.1.
