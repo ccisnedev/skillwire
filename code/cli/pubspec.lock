@@ -17,6 +17,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "14.1.0"
+  archive:
+    dependency: transitive
+    description:
+      name: archive
+      sha256: "2fda90592c0afd219c5e285618a98da835cd10df38372666093d25dfe457a2d0"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.7.1"
   args:
     dependency: transitive
     description:
@@ -92,10 +100,19 @@ packages:
   datajack:
     dependency: "direct main"
     description:
-      path: "../datajack"
-      relative: true
-    source: path
-    version: "0.3.0"
+      name: datajack
+      sha256: d4dacc5291ab12861f353bb164f76bade5b5e49dc1b65780adda2bde54ba545f
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.3.1"
+  ffi:
+    dependency: transitive
+    description:
+      name: ffi
+      sha256: "6d7fd89431262d8f3125e81b50d3847a091d846eafcd4fdb88dd06f36d705a45"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.0"
   file:
     dependency: transitive
     description:
@@ -196,10 +213,10 @@ packages:
     dependency: "direct main"
     description:
       name: modular_cli_sdk
-      sha256: cc25d2c34c0746ce6da8d38c0b3c960493bb4bcbb6bef63580f090057e8cd3ec
+      sha256: "68a959fcd734815d042b644c66cc7f05337a9c6414b29d07212e379ae0925741"
       url: "https://pub.dev"
     source: hosted
-    version: "0.11.0"
+    version: "0.12.0"
   node_preamble:
     dependency: transitive
     description:
@@ -232,6 +249,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.5.2"
+  posix:
+    dependency: transitive
+    description:
+      name: posix
+      sha256: "613646d076944f3acc125830af935b48d4b8a57a388691547bbfd25b434f4d63"
+      url: "https://pub.dev"
+    source: hosted
+    version: "6.5.4"
   preview_executor:
     dependency: transitive
     description:
@@ -283,9 +308,10 @@ packages:
   skillwire:
     dependency: "direct main"
     description:
-      path: "../skillwire"
-      relative: true
-    source: path
+      name: skillwire
+      sha256: "79a4c61e9b45aa734b9f10ec8401473bab9464f2389fc6d7afcf9a77fde2fd88"
+      url: "https://pub.dev"
+    source: hosted
     version: "0.2.0"
   source_map_stack_trace:
     dependency: transitive
