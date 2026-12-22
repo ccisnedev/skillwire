@@ -1,7 +1,6 @@
-# macss and inquiry each ship one package, so their CI is one job. This
-# repository ships three, and a green mark that did not say *which* of them is
-# green would be worth less than no mark. The matrix names the package, so a
-# failure reads as "datajack on Windows" rather than "CI".
+# The `skillwire` and `datajack` packages moved to ccisnedev/modular_cli, which
+# tests and releases them; this repository consumes them from pub.dev. What
+# is left here is `skillwire_cli` and the site.
 #
 # The paths filter is `code/**` and not per-package. A site-only change still
 # runs the package matrix, which costs a few minutes and buys the thing that
@@ -22,7 +21,7 @@ on:
       - '.github/workflows/ci.yml'
 
 jobs:
-  # ─── The three packages ────────────────────────────────────────────────────
+  # ─── skillwire_cli ─────────────────────────────────────────────────────────
   test:
     name: ${{ matrix.package }} (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
@@ -30,7 +29,7 @@ jobs:
       fail-fast: false
       matrix:
         # `cli` is the directory; the package inside it is `skillwire_cli`.
-        package: [skillwire, datajack, cli]
+        package: [cli]
         os: [ubuntu-latest, windows-latest]
 
     steps:

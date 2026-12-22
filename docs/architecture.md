@@ -4,7 +4,7 @@
 
 | Layer | Responsibility |
 |---|---|
-| `code/skillwire` | The `skillwire` package. Domain model, reconciliation, host matrix, ledger. Knows nothing about any particular CLI |
+| [`ccisnedev/modular_cli`](https://github.com/ccisnedev/modular_cli/tree/main/code/packages/skillwire): `code/packages/skillwire` | The `skillwire` package. Domain model, reconciliation, host matrix, ledger. Knows nothing about any particular CLI |
 | `code/cli` | `skillwire_cli`, the canonical consumer. Mounts the `skill` module over the `skillwire` package and ships its own skills as assets |
 
 ```

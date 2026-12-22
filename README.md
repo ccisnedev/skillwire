@@ -10,7 +10,7 @@ The `skillwire` package absorbs those differences. Define a capability once;
 it resolves where that capability must land, and in which shape, for each host.
 
 **Status:** implemented and in use. The `skillwire` package and `datajack` are on
-pub.dev; `macss` and `inquiry` both mount the module. Read
+pub.dev and live in [ccisnedev/modular_cli](https://github.com/ccisnedev/modular_cli); `macss` and `inquiry` both mount the module. Read
 [`docs/PRD.md`](docs/PRD.md) first — it is the contract.
 
 The site is at [skillwire.ccisne.dev](https://skillwire.ccisne.dev).
@@ -27,8 +27,6 @@ At two scopes: `global` (user-level) and `repo` (repository-level).
 
 ```
 code/
-  skillwire/   # the `skillwire` package — domain, reconciliation, matrix, ledger
-  datajack/    # the `datajack` package — the command-line surface over it
   site/        # skillwire.ccisne.dev, as Jaspr source rather than as output
   cli/         # `skillwire_cli` — the canonical consumer
     assets/

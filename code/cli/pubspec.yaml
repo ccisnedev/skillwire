@@ -15,20 +15,10 @@ executables:
 
 dependencies:
   cli_router: ^0.2.1
-  datajack: ^0.3.0
-  modular_cli_sdk: ^0.11.0
+  datajack: ^0.3.1
+  modular_cli_sdk: ^0.12.0
   path: ^1.9.1
   skillwire: ^0.2.0
-
-# Both are published, and both are also developed in this repository. The
-# overrides keep this CLI building against the working tree rather than
-# against the last release, so a change to either package is exercised by
-# `skillwire_cli`'s tests before it is published rather than after.
-dependency_overrides:
-  datajack:
-    path: ../datajack
-  skillwire:
-    path: ../skillwire
 
 dev_dependencies:
   lints: ^6.1.0
