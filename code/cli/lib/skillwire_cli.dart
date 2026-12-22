@@ -16,9 +16,10 @@ import 'package:datajack/datajack.dart';
 /// other two consumers see in a `block` when they meet one of its artifacts.
 const consumerName = 'skillwire_cli';
 
-/// Kept in step with `pubspec.yaml` by `version_test.dart`, because a version a
-/// binary reports that its package does not carry is worse than none.
-const skillwireCliVersion = '0.1.1';
+/// release-please bumps this and `pubspec.yaml` together, and a test checks
+/// they agree, because a version a binary reports that its package does not
+/// carry is worse than none.
+const skillwireCliVersion = '0.1.1'; // x-release-please-version
 
 /// The SDK routes every help request itself. Only `--version` needs
 /// normalising, since it has no version convention of its own.
