@@ -65,9 +65,13 @@ jobs:
       # sibling this workflow has to arrange.
       - uses: actions/checkout@v4
 
+      # Pinned until a stable jaspr 0.24 (analyzer 13) is adopted.
+      # `code/site/pubspec.lock` resolves only below Dart 3.13: jaspr_builder
+      # 0.23.x needs analyzer 12, and every build_web_compilers that accepts
+      # Dart 3.14 needs analyzer 13. Same pin as ccisnedev/macss#96.
       - uses: dart-lang/setup-dart@v1
         with:
-          sdk: stable
+          sdk: 3.12.2
 
       # Pinned to the version `pages.yml` publishes with. A CI that builds with
       # a different tool than the deploy is checking something else.
