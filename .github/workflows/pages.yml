@@ -31,9 +31,13 @@ jobs:
       # layout to keep in step with a relative path.
       - uses: actions/checkout@v4
 
+      # Pinned until a stable jaspr 0.24 (analyzer 13) is adopted.
+      # `code/site/pubspec.lock` resolves only below Dart 3.13: jaspr_builder
+      # 0.23.x needs analyzer 12, and every build_web_compilers that accepts
+      # Dart 3.14 needs analyzer 13. Same pin as ccisnedev/macss#96.
       - uses: dart-lang/setup-dart@v1
         with:
-          sdk: stable
+          sdk: 3.12.2
 
       # Pinned. A floating build tool means the published page can change
       # without a commit that explains why.
