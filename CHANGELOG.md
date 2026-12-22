@@ -9,6 +9,12 @@ This file records delivery history at the **project** level: what changed for
 the people who use the system, not every commit. Architectural decisions and
 their rationale belong in `docs/adr/`.
 
+From 0.1.2 on, releases of `skillwire_cli` are recorded in
+[code/cli/CHANGELOG.md](code/cli/CHANGELOG.md), written by release-please.
+The `skillwire` and `datajack` packages moved to
+[ccisnedev/modular_cli](https://github.com/ccisnedev/modular_cli), with their
+own changelogs.
+
 ## [Unreleased]
 
 ### skillwire_cli 0.1.1

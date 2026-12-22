@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bump-minor-pre-major": true,
+  "bump-patch-for-minor-pre-major": true,
+  "include-component-in-tag": true,
+  "include-v-in-tag": true,
+  "tag-separator": "-",
+  "packages": {
+    "code/cli": {
+      "release-type": "simple",
+      "component": "cli",
+      "package-name": "skillwire_cli",
+      "extra-files": [
+        {
+          "type": "generic",
+          "path": "pubspec.yaml"
+        },
+        {
+          "type": "generic",
+          "path": "lib/skillwire_cli.dart"
+        }
+      ]
+    }
+  }
+}
