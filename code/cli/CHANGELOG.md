@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.2](https://github.com/ccisnedev/skillwire/compare/cli-v0.1.1...cli-v0.1.2) (2026-12-22)
+
+
+### Continuous Integration
+
+* release skillwire_cli with release-please ([#17](https://github.com/ccisnedev/skillwire/issues/17)) ([8022857](https://github.com/ccisnedev/skillwire/commit/8022857f8d4bc44841895e2753eb32b57da7786c))
+
+## Changelog
+
 All notable changes to `skillwire_cli` are documented in this file. From
 0.1.2 on, release-please writes each entry from the Conventional Commit titles
 of the pull requests that touched `code/cli/`.
