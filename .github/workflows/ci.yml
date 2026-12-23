@@ -15,10 +15,9 @@ on:
     paths:
       - 'code/**'
       - '.github/workflows/ci.yml'
+  # No paths filter on pull requests: main requires these checks, and a
+  # required check that never runs blocks the pull request forever.
   pull_request:
-    paths:
-      - 'code/**'
-      - '.github/workflows/ci.yml'
 
 jobs:
   # ─── skillwire_cli ─────────────────────────────────────────────────────────
